@@ -36,20 +36,20 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [ishuar/tfskel](https://github.com/ishuar/tfskel) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code. (1 day ago)
-- [ishuar/ishuar.github.io](https://github.com/ishuar/ishuar.github.io) - Portfolio GitHub Page. (1 week ago)
+- [ishuar/ishuar.github.io](https://github.com/ishuar/ishuar.github.io) - Portfolio GitHub Page. (today)
+- [ishuar/tfskel](https://github.com/ishuar/tfskel) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code. (2 days ago)
 - [ishuar/aws-resource-inventory](https://github.com/ishuar/aws-resource-inventory) - Python utility to scan existing AWS resources — with tags across 100&#43; services (otherwise limited to EC2, VPC, Auto Scaling, S3, ECS). (2 months ago)
 
 ### 🔭 Latest releases I've contributed to
 
-- [ishuar/tfskel](https://github.com/ishuar/tfskel) ([v0.9.0](https://github.com/ishuar/tfskel/releases/tag/v0.9.0), 4 weeks ago) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code.
+- [ishuar/tfskel](https://github.com/ishuar/tfskel) ([v0.9.0](https://github.com/ishuar/tfskel/releases/tag/v0.9.0), 1 month ago) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code.
 - [ishuar/aws-resource-inventory](https://github.com/ishuar/aws-resource-inventory) ([v0.2.0](https://github.com/ishuar/aws-resource-inventory/releases/tag/v0.2.0), 3 months ago) - Python utility to scan existing AWS resources — with tags across 100&#43; services (otherwise limited to EC2, VPC, Auto Scaling, S3, ECS).
 
 ### 🔨 My recent Pull Requests
 
-- [fix(scaffold): skip success message when workflows.create is false](https://github.com/ishuar/tfskel/pull/137) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (2 days ago)
-- [ci: update golangci-lint to v2.15.0 and fix new findings](https://github.com/ishuar/tfskel/pull/136) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (6 days ago)
-- [refactor: drop the dead no-color branch from NewCommonStyles](https://github.com/ishuar/tfskel/pull/135) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (6 days ago)
+- [fix(scaffold): skip success message when workflows.create is false](https://github.com/ishuar/tfskel/pull/137) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (3 days ago)
+- [ci: update golangci-lint to v2.15.0 and fix new findings](https://github.com/ishuar/tfskel/pull/136) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (1 week ago)
+- [refactor: drop the dead no-color branch from NewCommonStyles](https://github.com/ishuar/tfskel/pull/135) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (1 week ago)
 
 ### ⭐ Recent Stars
 
