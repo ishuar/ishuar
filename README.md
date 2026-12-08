@@ -47,9 +47,9 @@
 
 ### 🔨 My recent Pull Requests
 
-- [feat: Prometheus exporter for Technitium DNS](https://github.com/ishuar/technitium_exporter/pull/2) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (today)
-- [feat: Technitium API client](https://github.com/ishuar/technitium_exporter/pull/1) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (today)
-- [fix(scaffold): skip success message when workflows.create is false](https://github.com/ishuar/tfskel/pull/137) on [ishuar/tfskel](https://github.com/ishuar/tfskel) (1 week ago)
+- [ci: upload test coverage to Codecov and refresh README](https://github.com/ishuar/technitium_exporter/pull/7) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (today)
+- [ci: automated releases](https://github.com/ishuar/technitium_exporter/pull/6) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (today)
+- [ci: tests, lint and vulnerability scans](https://github.com/ishuar/technitium_exporter/pull/5) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (today)
 
 ### ⭐ Recent Stars
 
