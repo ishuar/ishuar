@@ -36,21 +36,21 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) - A Prometheus exporter for Technitium DNS Server, with real counters. (3 days ago)
-- [ishuar/ishuar.github.io](https://github.com/ishuar/ishuar.github.io) - Portfolio GitHub Page. (4 days ago)
+- [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) - A Prometheus exporter for Technitium DNS Server, with real counters. (4 days ago)
+- [ishuar/ishuar.github.io](https://github.com/ishuar/ishuar.github.io) - Portfolio GitHub Page. (5 days ago)
 - [ishuar/tfskel](https://github.com/ishuar/tfskel) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code. (3 weeks ago)
 
 ### 🔭 Latest releases I've contributed to
 
-- [ishuar/tfskel](https://github.com/ishuar/tfskel) ([v0.9.1](https://github.com/ishuar/tfskel/releases/tag/v0.9.1), 4 days ago) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code.
+- [ishuar/tfskel](https://github.com/ishuar/tfskel) ([v0.9.1](https://github.com/ishuar/tfskel/releases/tag/v0.9.1), 5 days ago) - CLI tool to reduce Terraform operational complexity and enable scalable Infrastructure as Code.
 - [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) ([v0.1.0](https://github.com/ishuar/technitium_exporter/releases/tag/v0.1.0), 3 weeks ago) - A Prometheus exporter for Technitium DNS Server, with real counters.
 - [ishuar/aws-resource-inventory](https://github.com/ishuar/aws-resource-inventory) ([v0.2.0](https://github.com/ishuar/aws-resource-inventory/releases/tag/v0.2.0), 4 months ago) - Python utility to scan existing AWS resources — with tags across 100&#43; services (otherwise limited to EC2, VPC, Auto Scaling, S3, ECS).
 
 ### 🔨 My recent Pull Requests
 
-- [feat: export when Technitium started](https://github.com/ishuar/technitium_exporter/pull/27) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (3 days ago)
-- [docs: say what the Everyone group lets the API token read](https://github.com/ishuar/technitium_exporter/pull/19) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (3 days ago)
-- [ci: widen the renovate schedule and drop the duplicate regex managers](https://github.com/ishuar/technitium_exporter/pull/18) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (3 days ago)
+- [feat: export when Technitium started](https://github.com/ishuar/technitium_exporter/pull/27) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (4 days ago)
+- [docs: say what the Everyone group lets the API token read](https://github.com/ishuar/technitium_exporter/pull/19) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (4 days ago)
+- [ci: widen the renovate schedule and drop the duplicate regex managers](https://github.com/ishuar/technitium_exporter/pull/18) on [ishuar/technitium_exporter](https://github.com/ishuar/technitium_exporter) (4 days ago)
 
 ### ⭐ Recent Stars
 
